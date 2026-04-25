@@ -1,0 +1,149 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:'Poppins',sans-serif;
+    }body{
+    background:linear-gradient(to right,#4facfe,#00f2fe);
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    background:#fff;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    overflow:hidden;
+}
+
+.contact-info{
+    background:#1e90ff;
+    color:#fff;
+    padding:40px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.contact-info h2{
+    margin-bottom:20px;
+}
+
+.contact-info p{
+    margin-bottom:10px;
+    line-height:1.6;
+}
+
+.contact-form{
+    padding:40px;
+}
+
+.contact-form h2{
+    margin-bottom:20px;
+    color:#333;
+}
+
+.input-box{
+    margin-bottom:15px;
+}
+
+.input-box input,
+.input-box textarea{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    outline:none;
+    font-size:14px;
+}
+
+.input-box textarea{
+    resize:none;
+    height:100px;
+}
+
+.btn{
+    background:#1e90ff;
+    color:#fff;
+    border:none;
+    padding:12px;
+    width:100%;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#187bcd;
+}
+
+.success-message{
+    margin-top:15px;
+    color:green;
+    display:none;
+}
+
+@media(max-width:768px){
+    .container{
+        grid-template-columns:1fr;
+    }
+}
+
+</style>
+</head>
+<body><div class="container">
+    <div class="contact-info">
+        <h2>Get in Touch</h2>
+        <p>We would love to hear from you! Reach out for bookings, queries, or travel advice.</p>
+        <p><strong>📍 Address:</strong> 3146 Koontz, California</p>
+        <p><strong>📞 Phone:</strong> +01 (123) 4567 90</p>
+        <p><strong>✉ Email:</strong> tour@example.com</p>
+    </div><div class="contact-form">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+        <div class="input-box">
+            <input type="text" id="name" placeholder="Your Name" required>
+        </div>
+        <div class="input-box">
+            <input type="email" id="email" placeholder="Your Email" required>
+        </div>
+        <div class="input-box">
+            <textarea id="message" placeholder="Your Message" required></textarea>
+        </div>
+        <button type="submit" class="btn">Send Message</button>
+        <p class="success-message" id="successMsg">Message sent successfully!</p>
+    </form>
+</div>
+
+</div><script>
+    const form = document.getElementById('contactForm');
+    const successMsg = document.getElementById('successMsg');
+
+    form.addEventListener('submit', function(e){
+        e.preventDefault();
+
+        const name = document.getElementById('name').value;
+        const email = document.getElementById('email').value;
+        const message = document.getElementById('message').value;
+
+        if(name && email && message){
+            successMsg.style.display = 'block';
+            form.reset();
+        }
+    });
+</script></body>
+</html>

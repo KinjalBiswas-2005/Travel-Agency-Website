@@ -1,0 +1,261 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Travel Agency</title>
+  <link rel="stylesheet" href="./assets/css/style.css"/>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }body { background: #f5f7fa; color: #333; }
+
+header {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+              url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+  background-size: cover;
+  background-position: center;
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+header h1 { font-size: 3rem; }
+
+.container { padding: 40px 10%; }
+
+.about {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.about img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 12px;
+}
+
+.about-text { flex: 1; }
+
+.about-text h2 { margin-bottom: 15px; }
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 40px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.stat-box {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  width: 150px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.team {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.team h2 { margin-bottom: 30px; }
+
+.team-members {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.member {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 200px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.member:hover { transform: translateY(-10px); }
+
+.member img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+footer {
+  margin-top: 60px;
+  background: #222;
+  color: white;
+  padding: 20px;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  background: #ff6b6b;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover { background: #ff4b4b; }
+
+  </style>
+</head>
+<body><header>
+  <div>
+    <h1>About Our Journey</h1>
+    <p>We turn your travel dreams into unforgettable memories</p>
+  </div>
+</header><div class="container">
+  <section class="about">
+    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Travel">
+    <div class="about-text">
+      <h2>Who We Are</h2>
+      <p>We are a passionate travel agency dedicated to creating amazing travel experiences for our clients. From exotic beaches to mountain adventures, we plan everything with care and attention.</p>
+      <button onclick="showMessage()">Learn More</button>
+    </div>
+  </section>  <section class="stats">
+    <div class="stat-box">
+      <h3 id="clients">0</h3>
+      <p>Happy Clients</p>
+    </div>
+    <div class="stat-box">
+      <h3 id="tours">0</h3>
+      <p>Tours</p>
+    </div>
+    <div class="stat-box">
+      <h3 id="countries">0</h3>
+      <p>Countries</p>
+    </div>
+  </section>  <section class="team">
+    <h2>Meet Our Team</h2>
+    <div class="team-members">
+      <div class="member">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg">
+        <h4>Anna</h4>
+        <p>Travel Expert</p>
+      </div>
+      <div class="member">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg">
+        <h4>John</h4>
+        <p>Tour Manager</p>
+      </div>
+      <div class="member">
+        <img src="https://randomuser.me/api/portraits/women/68.jpg">
+        <h4>Lisa</h4>
+        <p>Planner</p>
+      </div>
+    </div>
+  </section>
+</div><footer class="footer">
+
+    <div class="footer-top">
+      <div class="container">
+
+        <div class="footer-brand" data-aos="fade-up" data-aos-duration="1000">
+          <a href="#" class="logo">
+            <img src="./assets/images/logo.svg" alt="Tourly logo">
+          </a>
+
+          <p class="footer-text">
+           Your trusted travel partner for unforgatable adventures. We craft journeys that create lasting memories.
+          </p>
+        </div>
+
+        <div class="footer-contact" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+          <h4 class="contact-title">Contact Us</h4>
+
+          <p class="contact-text">
+            Feel free to contact and reach us !!
+          </p>
+
+          <ul>
+            <li class="contact-item">
+              <ion-icon name="call-outline"></ion-icon>
+              <a href="tel:+01123456790" class="contact-link">☏  +01 (123) 4567 90</a>
+            </li>
+
+            <li class="contact-item">
+              <ion-icon name="mail-outline"></ion-icon>
+              <a href="mailto:info.tourly.com" class="contact-link">✉︎  info.tourly.com</a>
+            </li>
+
+            <li class="contact-item">
+              <ion-icon name="location-outline"></ion-icon>
+              <address>⚲  3146 Koontz, California</address>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-form" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+          <p class="form-text">
+            Subscribe our newsletter for more update & news !!
+          </p>
+
+          <form action="" class="form-wrapper">
+            <input type="email" name="email" class="input-field" placeholder="Enter Your Email" required>
+            <button type="submit" class="btn btn-secondary">Subscribe</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+
+        <p class="copyright">
+          &copy; 2025 <a href="">Tourly</a>. All rights reserved
+        </p>
+
+        <ul class="footer-bottom-list">
+          <li>
+            <a href="#" class="footer-bottom-link">Privacy Policy</a>
+          </li>
+          <li>
+            <a href="#" class="footer-bottom-link">Term & Condition</a>
+          </li>
+          <li>
+            <a href="#" class="footer-bottom-link">FAQ</a>
+          </li>
+        </ul>
+
+      </div>
+    </div>
+
+  </footer><script>
+  function showMessage() {
+    alert("We have been organizing trips for over 10 years!");
+  }
+
+  function animateValue(id, start, end, duration) {
+    let range = end - start;
+    let current = start;
+    let increment = end > start ? 1 : -1;
+    let stepTime = Math.abs(Math.floor(duration / range));
+    let obj = document.getElementById(id);
+
+    let timer = setInterval(function() {
+      current += increment;
+      obj.textContent = current;
+      if (current == end) clearInterval(timer);
+    }, stepTime);
+  }
+
+  window.onload = function() {
+    animateValue("clients", 0, 500, 2000);
+    animateValue("tours", 0, 220, 2000);
+    animateValue("countries", 0, 300, 2000);
+  }
+</script></body>
+</html>
